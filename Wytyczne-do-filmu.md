@@ -12,3 +12,50 @@ takie określenia jak „Akademia jako miejsce do rozwijania swoich pasji, otwar
 technologie; współpracujący z biznesem; kładąca nacisk na rozwój i
 tworzenie nauki”. 
 
+WYKORZYSTANIE: Materiał promocyjny, wizytówka Instytutu stanowiąca formę prezentacji
+Akademii im. Jana Długosza.
+
+CZAS: Oddanie filmu promocyjnego  musi nastąpić do 11 czerwca 2015 r.
+Maksymalnie 10 minutowy (może być krótszy) film reklamowy.
+
+<b>ELEMENTY PRZEKAZU DLA FILMU I SPOTU REKLAMOWEGO</b>
+TONACJA I KOLORYSTYKA: Intensywne, nasycone kolory, tworzące wrażenie ciepła, budujące pozytywne  odczucia.
+
+MONTAŻ: Należy uwzględniać płynne „przejścia” ze szczegółów na przestrzeń i odwrotnie. Film powinien uwzględniać identyfikację wizualną Akademii (logo i nazwę).
+
+OPRAWA DŹWIĘKOWA: Muzyka dynamiczna, żywa, pasująca do danego ujęcia.
+Opis muzyki poprzez wskazanie utworów i sposobów ich aranżacji.
+
+ELEMENTY PRZEWODNIE: 
+1. Ludzie radośni, cieszący się życiem i chwilą. 
+Studenci oraz wykładowcy.
+
+2.Ruch i dynamika powinny być wykorzystane w filmie i spocie reklamowym, ale nie mogą wprowadzać odczucia pędu/stresu związanego z tempem życia codziennego.
+
+3. Miejsca na uczelni zasługujące na szczególną uwagę.
+
+ELEMENTY TŁA: Tło prezentowanych osób stanowić powinna uczelnia z charakterystycznymi obiektami tj. budynek uczelni, sale wykładowe, sale specjalistyczne, gabinety, ciekawe miejsca w Częstochowie charakterystyczne dla miasta.
+
+</b>FILM: INFORMACJE TECHNICZNE </b>
+CZAS TRWANIA: Maksymalnie 10 minut.
+
+Film powinien być zrealizowany w taki sposób, aby można go było podzielić w postprodukcji na 5 modułów tematycznych (przy czym moduł 3 najdłuższy): 
+1.  Częstochowa - ok. 1 minuty
+2. Akademia budynek zewnątrz i wewnątrz - ok. 30 sekund
+3. Studenci (ujęcia w różnych aspektach - podczas zajęć, podczas przerw, podczas realizowania swoich pasji i zainteresowań, wywiady).- 3 minuty
+4. Wykładowcy (wywiady) - ok. 1 minuty
+Czas poszczególnych modułów można zmienić.
+
+WERSJE JĘZYKOWE: Lektor w polskiej wersji językowej + napisy angielskie.
+
+DANE TECHNICZNE: Możliwość konwersji do popularnych formatów wykorzystywanych:
+- w urządzeniach mobilnych
+- wersja do wyświetlania w Internecie
+
+INFORMACJE DODATKOWE: 
+1. Film przeznaczony będzie do emisji podczas działań realizowanych w ramach kampanii wizerunkowej uczelni.
+2. Przewiduje się skomponowanie autorskiej ścieżki dźwiękowej na potrzeby filmu i spotu promocyjnego.
+
+
+
+
