@@ -1,6 +1,6 @@
 <b>INFORMACJE OGÓLNE:</b><br/>
 Przedmiot: Przygotowanie scenariusza oraz produkcja filmu promocyjnego.
-
+<br/>
 <b>ZAŁOŻENIA:</b><br/>
 CEL: Film promocyjny przygotowany na podstawie scenariusza będzie elementem kampanii promującej Instytut Matematyki i Informatyki  dedykowany do różnych grup odbiorców- potencjalnych studentów, ich rodziców, turystów, partnerów biznesowych.
 
@@ -17,7 +17,7 @@ Akademii im. Jana Długosza.
 
 CZAS: Oddanie filmu promocyjnego  musi nastąpić do 11 czerwca 2015 r.
 Maksymalnie 10 minutowy (może być krótszy) film reklamowy.<br/>
-
+<br/>
 <b>ELEMENTY PRZEKAZU DLA FILMU I SPOTU REKLAMOWEGO</b><br/>
 TONACJA I KOLORYSTYKA: Intensywne, nasycone kolory, tworzące wrażenie ciepła, budujące pozytywne  odczucia.<br/>
 
@@ -51,7 +51,7 @@ WERSJE JĘZYKOWE: Lektor w polskiej wersji językowej + napisy angielskie.<br/>
 DANE TECHNICZNE:Możliwość konwersji do popularnych formatów wykorzystywanych:<br/>
 - w urządzeniach mobilnych<br/>
 - wersja do wyświetlania w Internecie<br/>
-
+<br/>
 <b>INFORMACJE DODATKOWE:</b> <br/>
 1. Film przeznaczony będzie do emisji podczas działań realizowanych w ramach kampanii wizerunkowej uczelni.
 2. Przewiduje się skomponowanie autorskiej ścieżki dźwiękowej na potrzeby filmu i spotu promocyjnego.<br/>
