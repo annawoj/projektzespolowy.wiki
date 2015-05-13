@@ -1,7 +1,7 @@
-<b>INFORMACJE OGÓLNE:</b><br/><br/>
+<b>INFORMACJE OGÓLNE:</b><br/>
 Przedmiot: Przygotowanie scenariusza oraz produkcja filmu promocyjnego.
 
-<b>ZAŁOŻENIA:</b><br/><br/>
+<b>ZAŁOŻENIA:</b><br/>
 CEL: Film promocyjny przygotowany na podstawie scenariusza będzie elementem kampanii promującej Instytut Matematyki i Informatyki  dedykowany do różnych grup odbiorców- potencjalnych studentów, ich rodziców, turystów, partnerów biznesowych.
 
 KOMUNIKAT: Zwrócenie uwagi odbiorców na Akademię im. Jana Długosza w Częstochowie (szczególnie na Instytut Matematyki i Informatyki) jako
@@ -36,7 +36,7 @@ Studenci oraz wykładowcy.<br/>
 
 ELEMENTY TŁA: Tło prezentowanych osób stanowić powinna uczelnia z charakterystycznymi obiektami tj. budynek uczelni, sale wykładowe, sale specjalistyczne, gabinety, ciekawe miejsca w Częstochowie charakterystyczne dla miasta.<br/>
 
-</b>INFORMACJE TECHNICZNE </b><br/><br/>
+<b>INFORMACJE TECHNICZNE </b><br/> 
 CZAS TRWANIA: Maksymalnie 10 minut.
 
 Film powinien być zrealizowany w taki sposób, aby można go było podzielić w postprodukcji na 5 modułów </br>tematycznych (przy czym moduł 3 najdłuższy): <br/>
