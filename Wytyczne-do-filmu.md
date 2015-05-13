@@ -16,9 +16,9 @@ WYKORZYSTANIE: Materiał promocyjny, wizytówka Instytutu stanowiąca formę pre
 Akademii im. Jana Długosza.
 
 CZAS: Oddanie filmu promocyjnego  musi nastąpić do 11 czerwca 2015 r.
-Maksymalnie 10 minutowy (może być krótszy) film reklamowy.
+Maksymalnie 10 minutowy (może być krótszy) film reklamowy.<br/>
 
-<b>ELEMENTY PRZEKAZU DLA FILMU I SPOTU REKLAMOWEGO</b><br/><br/>
+<b>ELEMENTY PRZEKAZU DLA FILMU I SPOTU REKLAMOWEGO</b><br/>
 TONACJA I KOLORYSTYKA: Intensywne, nasycone kolory, tworzące wrażenie ciepła, budujące pozytywne  odczucia.<br/>
 
 MONTAŻ: Należy uwzględniać płynne „przejścia” ze szczegółów na przestrzeń i odwrotnie. Film powinien uwzględniać identyfikację wizualną Akademii (logo i nazwę).<br/>
@@ -34,7 +34,7 @@ Studenci oraz wykładowcy.<br/>
 
 3. Miejsca na uczelni zasługujące na szczególną uwagę. <br/>
 
-ELEMENTY TŁA: Tło prezentowanych osób stanowić powinna uczelnia z charakterystycznymi obiektami tj. budynek uczelni, sale wykładowe, sale specjalistyczne, gabinety, ciekawe miejsca w Częstochowie charakterystyczne dla miasta.<br/>
+ELEMENTY TŁA: Tło prezentowanych osób stanowić powinna uczelnia z charakterystycznymi obiektami tj. budynek uczelni, sale wykładowe, sale specjalistyczne, gabinety, ciekawe miejsca w Częstochowie charakterystyczne dla miasta.<br/><br/>
 
 <b>INFORMACJE TECHNICZNE </b><br/> 
 CZAS TRWANIA: Maksymalnie 10 minut.
@@ -48,12 +48,11 @@ Czas poszczególnych modułów można zmienić.<br/>
 
 WERSJE JĘZYKOWE: Lektor w polskiej wersji językowej + napisy angielskie.<br/>
 
-DANE TECHNICZNE: <br/>
-Możliwość konwersji do popularnych formatów wykorzystywanych:<br/>
+DANE TECHNICZNE:Możliwość konwersji do popularnych formatów wykorzystywanych:<br/>
 - w urządzeniach mobilnych<br/>
 - wersja do wyświetlania w Internecie<br/>
 
-INFORMACJE DODATKOWE: <br/>
+<b>INFORMACJE DODATKOWE:</b> <br/>
 1. Film przeznaczony będzie do emisji podczas działań realizowanych w ramach kampanii wizerunkowej uczelni.
 2. Przewiduje się skomponowanie autorskiej ścieżki dźwiękowej na potrzeby filmu i spotu promocyjnego.<br/>
 
