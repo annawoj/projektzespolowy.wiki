@@ -51,7 +51,7 @@ WERSJE JĘZYKOWE: Lektor w polskiej wersji językowej + napisy angielskie.<br/>
 DANE TECHNICZNE:Możliwość konwersji do popularnych formatów wykorzystywanych:<br/>
 - w urządzeniach mobilnych<br/>
 - wersja do wyświetlania w Internecie<br/>
-<br/>
+
 <b>INFORMACJE DODATKOWE:</b> <br/>
 1. Film przeznaczony będzie do emisji podczas działań realizowanych w ramach kampanii wizerunkowej uczelni.
 2. Przewiduje się skomponowanie autorskiej ścieżki dźwiękowej na potrzeby filmu i spotu promocyjnego.<br/>
