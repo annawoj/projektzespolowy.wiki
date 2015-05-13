@@ -26,21 +26,21 @@ MONTAŻ: Należy uwzględniać płynne „przejścia” ze szczegółów na prze
 OPRAWA DŹWIĘKOWA: Muzyka dynamiczna, żywa, pasująca do danego ujęcia.
 Opis muzyki poprzez wskazanie utworów i sposobów ich aranżacji.
 
-ELEMENTY PRZEWODNIE: 
+ELEMENTY PRZEWODNIE: </br>
 1. Ludzie radośni, cieszący się życiem i chwilą. 
-Studenci oraz wykładowcy.
+Studenci oraz wykładowcy.</br>
 
-2.Ruch i dynamika powinny być wykorzystane w filmie i spocie reklamowym, ale nie mogą wprowadzać odczucia pędu/stresu związanego z tempem życia codziennego.
+2.Ruch i dynamika powinny być wykorzystane w filmie i spocie reklamowym, ale nie mogą wprowadzać odczucia pędu/stresu związanego z tempem życia codziennego.</br>
 
-3. Miejsca na uczelni zasługujące na szczególną uwagę.
+3. Miejsca na uczelni zasługujące na szczególną uwagę.</br>
 
 ELEMENTY TŁA: Tło prezentowanych osób stanowić powinna uczelnia z charakterystycznymi obiektami tj. budynek uczelni, sale wykładowe, sale specjalistyczne, gabinety, ciekawe miejsca w Częstochowie charakterystyczne dla miasta.
 
-</b>FILM: INFORMACJE TECHNICZNE </b>
+</b>INFORMACJE TECHNICZNE </b></br>
 CZAS TRWANIA: Maksymalnie 10 minut.
 
 Film powinien być zrealizowany w taki sposób, aby można go było podzielić w postprodukcji na 5 modułów tematycznych (przy czym moduł 3 najdłuższy): 
-1.  Częstochowa - ok. 1 minuty
+1. Częstochowa - ok. 1 minuty
 2. Akademia budynek zewnątrz i wewnątrz - ok. 30 sekund
 3. Studenci (ujęcia w różnych aspektach - podczas zajęć, podczas przerw, podczas realizowania swoich pasji i zainteresowań, wywiady).- 3 minuty
 4. Wykładowcy (wywiady) - ok. 1 minuty
