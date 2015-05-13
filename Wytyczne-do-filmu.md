@@ -56,6 +56,8 @@ INFORMACJE DODATKOWE:
 1. Film przeznaczony będzie do emisji podczas działań realizowanych w ramach kampanii wizerunkowej uczelni.
 2. Przewiduje się skomponowanie autorskiej ścieżki dźwiękowej na potrzeby filmu i spotu promocyjnego.
 
+PRAWA AUTORSKIE: Pełne prawa do filmu wraz ze wszystkimi elementami (np. ścieżka
+dźwiękowa); do wykorzystania we wszystkich możliwych mediach.
 
 
 
