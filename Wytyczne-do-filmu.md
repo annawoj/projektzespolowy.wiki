@@ -1,7 +1,7 @@
-<b>INFORMACJE OGÓLNE:</b><br/>
+<b>INFORMACJE OGÓLNE:</b><br/><br/>
 Przedmiot: Przygotowanie scenariusza oraz produkcja filmu promocyjnego.
 
-<b>ZAŁOŻENIA:</b><br/>
+<b>ZAŁOŻENIA:</b><br/><br/>
 CEL: Film promocyjny przygotowany na podstawie scenariusza będzie elementem kampanii promującej Instytut Matematyki i Informatyki  dedykowany do różnych grup odbiorców- potencjalnych studentów, ich rodziców, turystów, partnerów biznesowych.
 
 KOMUNIKAT: Zwrócenie uwagi odbiorców na Akademię im. Jana Długosza w Częstochowie (szczególnie na Instytut Matematyki i Informatyki) jako
@@ -18,7 +18,7 @@ Akademii im. Jana Długosza.
 CZAS: Oddanie filmu promocyjnego  musi nastąpić do 11 czerwca 2015 r.
 Maksymalnie 10 minutowy (może być krótszy) film reklamowy.
 
-<b>ELEMENTY PRZEKAZU DLA FILMU I SPOTU REKLAMOWEGO</b><br/>
+<b>ELEMENTY PRZEKAZU DLA FILMU I SPOTU REKLAMOWEGO</b><br/><br/>
 TONACJA I KOLORYSTYKA: Intensywne, nasycone kolory, tworzące wrażenie ciepła, budujące pozytywne  odczucia.<br/>
 
 MONTAŻ: Należy uwzględniać płynne „przejścia” ze szczegółów na przestrzeń i odwrotnie. Film powinien uwzględniać identyfikację wizualną Akademii (logo i nazwę).<br/>
@@ -32,11 +32,11 @@ Studenci oraz wykładowcy.<br/>
 
 2.Ruch i dynamika powinny być wykorzystane w filmie i spocie reklamowym, ale nie mogą wprowadzać odczucia pędu/stresu związanego z tempem życia codziennego.<br/>
 
-3. Miejsca na uczelni zasługujące na szczególną uwagę.<br/>
+3. Miejsca na uczelni zasługujące na szczególną uwagę. <br/>
 
 ELEMENTY TŁA: Tło prezentowanych osób stanowić powinna uczelnia z charakterystycznymi obiektami tj. budynek uczelni, sale wykładowe, sale specjalistyczne, gabinety, ciekawe miejsca w Częstochowie charakterystyczne dla miasta.<br/>
 
-</b>INFORMACJE TECHNICZNE </b><br/>
+</b>INFORMACJE TECHNICZNE </b><br/><br/>
 CZAS TRWANIA: Maksymalnie 10 minut.
 
 Film powinien być zrealizowany w taki sposób, aby można go było podzielić w postprodukcji na 5 modułów </br>tematycznych (przy czym moduł 3 najdłuższy): <br/>
@@ -46,7 +46,7 @@ Film powinien być zrealizowany w taki sposób, aby można go było podzielić w
 4. Wykładowcy (wywiady) - ok. 1 minuty<br/>
 Czas poszczególnych modułów można zmienić.<br/>
 
-WERSJE JĘZYKOWE: Lektor w polskiej wersji językowej + napisy angielskie.
+WERSJE JĘZYKOWE: Lektor w polskiej wersji językowej + napisy angielskie.<br/>
 
 DANE TECHNICZNE: <br/>
 Możliwość konwersji do popularnych formatów wykorzystywanych:<br/>
@@ -55,7 +55,7 @@ Możliwość konwersji do popularnych formatów wykorzystywanych:<br/>
 
 INFORMACJE DODATKOWE: <br/>
 1. Film przeznaczony będzie do emisji podczas działań realizowanych w ramach kampanii wizerunkowej uczelni.
-2. Przewiduje się skomponowanie autorskiej ścieżki dźwiękowej na potrzeby filmu i spotu promocyjnego.
+2. Przewiduje się skomponowanie autorskiej ścieżki dźwiękowej na potrzeby filmu i spotu promocyjnego.<br/>
 
 PRAWA AUTORSKIE: Pełne prawa do filmu wraz ze wszystkimi elementami (np. ścieżka
 dźwiękowa); do wykorzystania we wszystkich możliwych mediach.
