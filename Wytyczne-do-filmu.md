@@ -1,6 +1,6 @@
 <b>INFORMACJE OGÓLNE:</b><br/>
-Przedmiot: Przygotowanie scenariusza oraz produkcja filmu promocyjnego.
-<br/>
+Przedmiot: Przygotowanie scenariusza oraz produkcja filmu promocyjnego.<br/>
+
 <b>ZAŁOŻENIA:</b><br/>
 CEL: Film promocyjny przygotowany na podstawie scenariusza będzie elementem kampanii promującej Instytut Matematyki i Informatyki  dedykowany do różnych grup odbiorców- potencjalnych studentów, ich rodziców, turystów, partnerów biznesowych.
 
@@ -53,7 +53,7 @@ DANE TECHNICZNE:Możliwość konwersji do popularnych formatów wykorzystywanych
 - wersja do wyświetlania w Internecie<br/>
 
 <b>INFORMACJE DODATKOWE:</b> <br/>
-1. Film przeznaczony będzie do emisji podczas działań realizowanych w ramach kampanii wizerunkowej uczelni.
+1. Film przeznaczony będzie do emisji podczas działań realizowanych w ramach kampanii wizerunkowej uczelni.<br/>
 2. Przewiduje się skomponowanie autorskiej ścieżki dźwiękowej na potrzeby filmu i spotu promocyjnego.<br/>
 
 PRAWA AUTORSKIE: Pełne prawa do filmu wraz ze wszystkimi elementami (np. ścieżka
