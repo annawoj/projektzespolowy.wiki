@@ -18,8 +18,8 @@ Akademii im. Jana Długosza.
 CZAS: Oddanie filmu promocyjnego  musi nastąpić do 11 czerwca 2015 r.
 Maksymalnie 10 minutowy (może być krótszy) film reklamowy.
 
-<b>ELEMENTY PRZEKAZU DLA FILMU I SPOTU REKLAMOWEGO</b>
-TONACJA I KOLORYSTYKA: Intensywne, nasycone kolory, tworzące wrażenie ciepła, budujące pozytywne  odczucia.
+<b>ELEMENTY PRZEKAZU DLA FILMU I SPOTU REKLAMOWEGO</b><br/>
+TONACJA I KOLORYSTYKA: Intensywne, nasycone kolory, tworzące wrażenie ciepła, budujące pozytywne  odczucia.<br/>
 
 MONTAŻ: Należy uwzględniać płynne „przejścia” ze szczegółów na przestrzeń i odwrotnie. Film powinien uwzględniać identyfikację wizualną Akademii (logo i nazwę).<br/>
 
